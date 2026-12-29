@@ -1,6 +1,6 @@
 {
   "name": "@askkim/youth-4h-books",
-  "version": "0.1.0-alpha.2",
+  "version": "0.1.0-alpha.3",
   "private": false,
   "description": "Route-less 4-H youth project record book plugin contract and helpers for The Free Pedigree Project.",
   "license": "AGPL-3.0-or-later",
